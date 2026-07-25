@@ -175,11 +175,56 @@ homepage zelf).
 
 Als daar nog iets staat in de trant van "TopPhoneDeals – Best iPhone & Samsung Deals",
 dan is dat het eerste wat een zoeker van je ziet — en dan is de hele herpositionering
-op de pagina zelf voor niets. Suggestie in lijn met de nieuwe H1:
+op de pagina zelf voor niets.
 
-- **Titel:** `iPhone or Galaxy? Compare Prices & Models 2026`
-- **Beschrijving:** `Not sure which phone to buy? Answer five questions and get one clear
-  recommendation, then see live prices from trusted eBay sellers worldwide — in your own
-  currency.`
+**Titel** (56 tekens):
 
-Houd de titel onder ~60 tekens en de beschrijving onder ~155, anders kapt Google af.
+```
+iPhone vs Samsung Galaxy 2026: Which One Should You Buy?
+```
+
+**Description** (153 tekens):
+
+```
+Not sure which phone to buy? Answer 5 questions for a clear recommendation, then see live eBay prices in your currency. Every iPhone and Galaxy compared.
+```
+
+De titel opent met `iPhone vs Samsung Galaxy` — de woordvolgorde die mensen daadwerkelijk
+intypen, en Google weegt de eerste woorden iets zwaarder. Daarna de koopvraag, die
+één op één matcht met de nieuwe H1 en met wat de keuzehulp doet. Je belooft in de
+zoekresultaten dus precies wat de pagina levert.
+
+De description opent met de gemoedstoestand van de zoeker in plaats van met jezelf,
+noemt daarna het unieke (de vijf vragen) en pas dan de prijzen. "Deals" komt er niet
+in voor; "eBay" wel, want dat is een vertrouwenswoord.
+
+Alternatieven als je twijfelt:
+
+| Titel | Tekens |
+|---|---|
+| `Which Should You Buy: iPhone or Samsung Galaxy? (2026)` | 54 |
+| `iPhone vs Galaxy 2026: Compare Every Model & Real Prices` | 56 |
+
+De eerste zet de koopvraag vooraan — sterker voor de klik, iets zwakker voor het
+keyword. De tweede mikt op vergelijkers in plaats van op twijfelaars.
+
+### Drie valkuilen
+
+**Geen sitenaam erachter.** Rank Math vult standaard iets als `%title% %sep% %sitename%`
+in. Laat je dat staan, dan wordt het "…Which One Should You Buy? - TopPhoneDeals" — dat
+kost tekens én het is precies het woord waar je vanaf wilt. Zet de kale titel in het
+veld, zonder variabelen.
+
+**Juiste plek.** De homepage is een statische pagina, dus de Rank Math-velden ín de
+pagina-editor winnen van Titles & Meta → Homepage. Rank Math meldt dat zelf. Vul het
+onderaan de bewerkpagina in.
+
+**Pixels, niet tekens.** Google kapt af op breedte. Rank Math toont een live voorbeeld
+met een balkje — hou dat groen. Hoofdletters en brede letters tellen zwaarder dan het
+aantal doet vermoeden.
+
+Tot slot een verwachting: Google herschrijft meta-descriptions regelmatig op eigen
+houtje, afhankelijk van de zoekopdracht. De titel wordt veel vaker gerespecteerd.
+Reken op de titel voor je positionering en zie de description als een voorstel dat
+soms wordt overgenomen. Een hercrawl duurt dagen tot weken; je kunt 'm versnellen via
+Search Console → URL-inspectie → Indexering aanvragen.
