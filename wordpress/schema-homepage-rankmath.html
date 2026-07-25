@@ -24,7 +24,7 @@
     4. Plak alles hieronder, van <script> tot </script>
     5. Insertion:    Auto Insert → Site Wide Header
     6. Smart Conditional Logic → Enable → Show → Page → is → Front Page
-       (of: Page URL → is → https://jouw-domein.com/)
+       (of: Page URL → is → https://topphonedeals.com/)
     7. Opslaan en op Active zetten
 
   ► STAP 6 IS NIET OPTIONEEL. Zonder die conditie staat deze FAQ-schema
@@ -33,9 +33,16 @@
     is een reden voor een handmatige maatregel, geen slordigheidje.
 
   ┌─────────────────────────────────────────────────────────────────┐
-  │ VOOR GEBRUIK: vervang elke https://JOUW-DOMEIN.com door je      │
-  │ echte domein — 24 stuks in de code hieronder. Eén zoek-en-      │
-  │ vervang in je editor doet ze allemaal in één keer.              │
+  │ DOMEIN STAAT AL INGEVULD: https://topphonedeals.com             │
+  │ Je hoeft niets meer te vervangen. Plakken en klaar.             │
+  │                                                                 │
+  │ TENZIJ je site op www draait. Kijk in je adresbalk als je de    │
+  │ homepage opent: staat er "www.topphonedeals.com"? Doe dan één   │
+  │ zoek-en-vervang van                                             │
+  │      https://topphonedeals.com  →  https://www.topphonedeals.com│
+  │ (26 stuks). Schema-URL's moeten exact matchen met de vorm die   │
+  │ je site daadwerkelijk serveert, anders verwijzen ze naar een    │
+  │ adres dat redirect en telt Google ze niet mee.                  │
   └─────────────────────────────────────────────────────────────────┘
 
   CONTROLEREN NA PLAATSING
@@ -67,8 +74,8 @@
   "@graph": [
     {
       "@type": "FAQPage",
-      "@id": "https://JOUW-DOMEIN.com/#faq",
-      "isPartOf": { "@id": "https://JOUW-DOMEIN.com/#webpage" },
+      "@id": "https://topphonedeals.com/#faq",
+      "isPartOf": { "@id": "https://topphonedeals.com/#webpage" },
       "mainEntity": [
         {
           "@type": "Question",
@@ -122,33 +129,33 @@
     },
     {
       "@type": "ItemList",
-      "@id": "https://JOUW-DOMEIN.com/#lineup",
+      "@id": "https://topphonedeals.com/#lineup",
       "name": "Every iPhone and Samsung Galaxy worth buying in 2026",
       "description": "The complete line-up compared on TopPhoneDeals: 21 models across five series.",
       "numberOfItems": 21,
       "itemListOrder": "https://schema.org/ItemListUnordered",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1,  "name": "iPhone 17 Pro Max", "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-17-series/iphone-17-pro-max/" },
-        { "@type": "ListItem", "position": 2,  "name": "iPhone 17 Pro",     "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-17-series/iphone-17-pro/" },
-        { "@type": "ListItem", "position": 3,  "name": "iPhone 17",         "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-17-series/iphone-17/" },
-        { "@type": "ListItem", "position": 4,  "name": "iPhone Air",        "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-17-series/iphone-air/" },
-        { "@type": "ListItem", "position": 5,  "name": "iPhone 17e",        "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-17-series/iphone-17e/" },
-        { "@type": "ListItem", "position": 6,  "name": "iPhone 16 Pro Max", "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-16-series/iphone-16-pro-max/" },
-        { "@type": "ListItem", "position": 7,  "name": "iPhone 16 Pro",     "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-16-series/iphone-16-pro/" },
-        { "@type": "ListItem", "position": 8,  "name": "iPhone 16 Plus",    "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-16-series/iphone-16-plus/" },
-        { "@type": "ListItem", "position": 9,  "name": "iPhone 16",         "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-16-series/iphone-16/" },
-        { "@type": "ListItem", "position": 10, "name": "iPhone 16e",        "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-16-series/iphone-16e/" },
-        { "@type": "ListItem", "position": 11, "name": "iPhone 15 Pro Max", "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-15-series/iphone-15-pro-max/" },
-        { "@type": "ListItem", "position": 12, "name": "iPhone 15 Pro",     "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-15-series/iphone-15-pro/" },
-        { "@type": "ListItem", "position": 13, "name": "iPhone 15 Plus",    "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-15-series/iphone-15-plus/" },
-        { "@type": "ListItem", "position": 14, "name": "iPhone 15",         "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-15-series/iphone-15/" },
-        { "@type": "ListItem", "position": 15, "name": "Galaxy S26 Ultra",  "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/galaxy-s26-vs-s25-samsung-series-comparison-2026/samsung-galaxy-s26-series/galaxy-s26-ultra/" },
-        { "@type": "ListItem", "position": 16, "name": "Galaxy S26+",       "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/galaxy-s26-vs-s25-samsung-series-comparison-2026/samsung-galaxy-s26-series/galaxy-s26-plus/" },
-        { "@type": "ListItem", "position": 17, "name": "Galaxy S26",        "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/galaxy-s26-vs-s25-samsung-series-comparison-2026/samsung-galaxy-s26-series/galaxy-s26/" },
-        { "@type": "ListItem", "position": 18, "name": "Galaxy S25 Ultra",  "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/galaxy-s26-vs-s25-samsung-series-comparison-2026/samsung-galaxy-s25-series/galaxy-s25-ultra/" },
-        { "@type": "ListItem", "position": 19, "name": "Galaxy S25+",       "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/galaxy-s26-vs-s25-samsung-series-comparison-2026/samsung-galaxy-s25-series/galaxy-s25-plus/" },
-        { "@type": "ListItem", "position": 20, "name": "Galaxy S25",        "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/galaxy-s26-vs-s25-samsung-series-comparison-2026/samsung-galaxy-s25-series/galaxy-s25/" },
-        { "@type": "ListItem", "position": 21, "name": "Galaxy S25 FE",     "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/galaxy-s26-vs-s25-samsung-series-comparison-2026/samsung-galaxy-s25-series/galaxy-s25-fe/" }
+        { "@type": "ListItem", "position": 1,  "name": "iPhone 17 Pro Max", "url": "https://topphonedeals.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-17-series/iphone-17-pro-max/" },
+        { "@type": "ListItem", "position": 2,  "name": "iPhone 17 Pro",     "url": "https://topphonedeals.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-17-series/iphone-17-pro/" },
+        { "@type": "ListItem", "position": 3,  "name": "iPhone 17",         "url": "https://topphonedeals.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-17-series/iphone-17/" },
+        { "@type": "ListItem", "position": 4,  "name": "iPhone Air",        "url": "https://topphonedeals.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-17-series/iphone-air/" },
+        { "@type": "ListItem", "position": 5,  "name": "iPhone 17e",        "url": "https://topphonedeals.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-17-series/iphone-17e/" },
+        { "@type": "ListItem", "position": 6,  "name": "iPhone 16 Pro Max", "url": "https://topphonedeals.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-16-series/iphone-16-pro-max/" },
+        { "@type": "ListItem", "position": 7,  "name": "iPhone 16 Pro",     "url": "https://topphonedeals.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-16-series/iphone-16-pro/" },
+        { "@type": "ListItem", "position": 8,  "name": "iPhone 16 Plus",    "url": "https://topphonedeals.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-16-series/iphone-16-plus/" },
+        { "@type": "ListItem", "position": 9,  "name": "iPhone 16",         "url": "https://topphonedeals.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-16-series/iphone-16/" },
+        { "@type": "ListItem", "position": 10, "name": "iPhone 16e",        "url": "https://topphonedeals.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-16-series/iphone-16e/" },
+        { "@type": "ListItem", "position": 11, "name": "iPhone 15 Pro Max", "url": "https://topphonedeals.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-15-series/iphone-15-pro-max/" },
+        { "@type": "ListItem", "position": 12, "name": "iPhone 15 Pro",     "url": "https://topphonedeals.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-15-series/iphone-15-pro/" },
+        { "@type": "ListItem", "position": 13, "name": "iPhone 15 Plus",    "url": "https://topphonedeals.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-15-series/iphone-15-plus/" },
+        { "@type": "ListItem", "position": 14, "name": "iPhone 15",         "url": "https://topphonedeals.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-15-series/iphone-15/" },
+        { "@type": "ListItem", "position": 15, "name": "Galaxy S26 Ultra",  "url": "https://topphonedeals.com/iphone-vs-samsung-galaxy-2026-full-comparison/galaxy-s26-vs-s25-samsung-series-comparison-2026/samsung-galaxy-s26-series/galaxy-s26-ultra/" },
+        { "@type": "ListItem", "position": 16, "name": "Galaxy S26+",       "url": "https://topphonedeals.com/iphone-vs-samsung-galaxy-2026-full-comparison/galaxy-s26-vs-s25-samsung-series-comparison-2026/samsung-galaxy-s26-series/galaxy-s26-plus/" },
+        { "@type": "ListItem", "position": 17, "name": "Galaxy S26",        "url": "https://topphonedeals.com/iphone-vs-samsung-galaxy-2026-full-comparison/galaxy-s26-vs-s25-samsung-series-comparison-2026/samsung-galaxy-s26-series/galaxy-s26/" },
+        { "@type": "ListItem", "position": 18, "name": "Galaxy S25 Ultra",  "url": "https://topphonedeals.com/iphone-vs-samsung-galaxy-2026-full-comparison/galaxy-s26-vs-s25-samsung-series-comparison-2026/samsung-galaxy-s25-series/galaxy-s25-ultra/" },
+        { "@type": "ListItem", "position": 19, "name": "Galaxy S25+",       "url": "https://topphonedeals.com/iphone-vs-samsung-galaxy-2026-full-comparison/galaxy-s26-vs-s25-samsung-series-comparison-2026/samsung-galaxy-s25-series/galaxy-s25-plus/" },
+        { "@type": "ListItem", "position": 20, "name": "Galaxy S25",        "url": "https://topphonedeals.com/iphone-vs-samsung-galaxy-2026-full-comparison/galaxy-s26-vs-s25-samsung-series-comparison-2026/samsung-galaxy-s25-series/galaxy-s25/" },
+        { "@type": "ListItem", "position": 21, "name": "Galaxy S25 FE",     "url": "https://topphonedeals.com/iphone-vs-samsung-galaxy-2026-full-comparison/galaxy-s26-vs-s25-samsung-series-comparison-2026/samsung-galaxy-s25-series/galaxy-s25-fe/" }
       ]
     }
   ]

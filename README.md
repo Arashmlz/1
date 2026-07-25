@@ -39,8 +39,11 @@ geen vervanging — ze raken elkaars elementen niet.
 2. Nieuwe WPCode JS-snippet met `homepage-extra.js`, Site Wide Footer, activeren.
 3. Nieuwe WPCode HTML-snippet met `schema-homepage.html`, Site Wide Header.
    **Zet een conditie op "Is Front Page"** — sitewide plaatsen is fout, zie hieronder.
-4. Zoek-en-vervang in stap 3 alle 8 keer `https://JOUW-DOMEIN.com` door je echte domein.
-5. Controleer via <https://search.google.com/test/rich-results>.
+4. Controleer via <https://search.google.com/test/rich-results>.
+
+Het domein `https://topphonedeals.com` staat al ingevuld in beide schema-bestanden.
+Draait je site op **www**, doe dan één zoek-en-vervang naar `https://www.topphonedeals.com`
+voordat je plakt — schema-URL's moeten exact matchen met de vorm die je site serveert.
 
 ---
 
