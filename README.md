@@ -26,7 +26,8 @@ alle shortcodes en alle compare-tool-hooks zijn ongewijzigd.
 
 | Bestand | Waar het hoort |
 |---|---|
-| `wordpress/homepage.html` | Custom HTML-blok op de homepage |
+| `wordpress/homepage-production.html` | **Custom HTML-blok op de homepage** — dit plakken |
+| `wordpress/homepage.html` | Zelfde pagina mét alle uitleg — naslag, niet plakken |
 | `assets/js/homepage-extra.js` | WPCode → JavaScript-snippet → Site Wide Footer |
 | `wordpress/schema-homepage-rankmath.html` | WPCode → HTML-snippet → Site Wide Header, **alleen homepage** |
 | `wordpress/schema-homepage.html` | Niet gebruiken — variant zonder SEO-plugin |
@@ -36,7 +37,7 @@ geen vervanging — ze raken elkaars elementen niet.
 
 ### Installatievolgorde
 
-1. Plak `homepage.html` in het Custom HTML-blok (vervangt de oude inhoud).
+1. Plak `homepage-production.html` in het Custom HTML-blok (vervangt de oude inhoud).
 2. Nieuwe WPCode JS-snippet met `homepage-extra.js`, Site Wide Footer, activeren.
 3. Nieuwe WPCode HTML-snippet met `schema-homepage-rankmath.html`, Site Wide Header.
    **Zet een conditie op "Is Front Page"** — sitewide plaatsen is fout, zie hieronder.
@@ -44,6 +45,20 @@ geen vervanging — ze raken elkaars elementen niet.
 
 Het domein `https://topphonedeals.com` staat ingevuld en is bevestigd als non-www.
 Er valt niets meer te vervangen.
+
+### Waarom twee homepage-bestanden
+
+`homepage.html` is de bron met alle toelichting erin. Prettig om te lezen, maar HTML-
+en CSS-commentaar wordt gewoon meegestuurd naar de browser: 12,5 KB per paginaweergave,
+11% van het blok. Na gzip blijft daar weinig van over, dus dat is niet het punt.
+
+Het punt is dat er onderhoudsnotities in staan die niet in een openbare paginabron
+horen — regels over welke cijfers op de oude pagina niet te staven waren, en over de
+merknaam. Iedereen kan die met "paginabron weergeven" lezen.
+
+`homepage-production.html` is hetzelfde bestand zonder commentaar. Geverifieerd
+identiek op hrefs, id's, shortcodes, sectiestructuur en het aantal `<style>`-tags.
+Bewerk je iets, doe het dan in `homepage.html` en genereer de productieversie opnieuw.
 
 ---
 
