@@ -1,0 +1,159 @@
+<!--
+  TopPhoneDeals — Structured Data (JSON-LD) voor de HOMEPAGE
+  v13.0
+
+  WAAR HOORT DIT?
+    WPCode → nieuwe snippet → type "HTML Snippet"
+           → Location: Site Wide Header
+           → Smart Conditional Logic: ALLEEN de homepage
+             (Page URL is https://JOUW-DOMEIN.com/  — of "Is Front Page")
+
+    Zet dit NIET sitewide zonder conditie. De FAQPage-schema hieronder
+    hoort bij de FAQ die op de homepage staat; op andere pagina's zou
+    je Google vertellen dat daar vragen staan die er niet staan, en dat
+    is een reden voor een handmatige maatregel.
+
+  ┌─────────────────────────────────────────────────────────────────┐
+  │ VOOR GEBRUIK: vervang ALLE 8 keer https://JOUW-DOMEIN.com       │
+  │ door je echte domein (met https, zonder slash op het eind bij   │
+  │ de @id-waarden). Zoek-en-vervang in één keer.                   │
+  └─────────────────────────────────────────────────────────────────┘
+
+  WAAROM DIT ERTOE DOET
+    Je site had nul structured data. Voor een vergelijkingssite is dat
+    de goedkoopste winst die er is: de FAQ kan als uitklapbaar blok in
+    de zoekresultaten verschijnen, wat je CTR verhoogt zonder dat je
+    één positie hoeft te stijgen.
+
+  LET OP — ONDERHOUD
+    De tekst in de FAQPage hieronder moet WOORDELIJK overeenkomen met
+    wat de bezoeker op de pagina ziet (sectie s-faq in homepage.html).
+    Verander je daar een antwoord, verander het hier ook. Schema die
+    niet matcht met de zichtbare pagina is een overtreding van Google's
+    richtlijnen, geen slordigheidje.
+
+  CONTROLEREN
+    https://search.google.com/test/rich-results
+-->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://JOUW-DOMEIN.com/#organization",
+      "name": "TopPhoneDeals",
+      "alternateName": "iPhone vs Galaxy buying guide",
+      "url": "https://JOUW-DOMEIN.com/",
+      "description": "Independent comparison platform for Apple iPhone and Samsung Galaxy smartphones, showing live prices from eBay sellers worldwide.",
+      "sameAs": []
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://JOUW-DOMEIN.com/#website",
+      "url": "https://JOUW-DOMEIN.com/",
+      "name": "TopPhoneDeals",
+      "description": "Compare every current iPhone and Samsung Galaxy, then see what each one actually costs today.",
+      "publisher": { "@id": "https://JOUW-DOMEIN.com/#organization" },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://JOUW-DOMEIN.com/#webpage",
+      "url": "https://JOUW-DOMEIN.com/",
+      "name": "iPhone or Galaxy: which one should you buy in 2026?",
+      "description": "Answer five questions and get one recommendation. Compare every current iPhone and Samsung Galaxy side by side, then see live prices from eBay sellers worldwide in your own currency.",
+      "isPartOf": { "@id": "https://JOUW-DOMEIN.com/#website" },
+      "about": { "@id": "https://JOUW-DOMEIN.com/#organization" },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://JOUW-DOMEIN.com/#faq",
+      "isPartOf": { "@id": "https://JOUW-DOMEIN.com/#webpage" },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is it safe to buy a phone on eBay?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Generally yes, provided you pick the seller as carefully as you pick the phone. eBay Money Back Guarantee covers you if an item never arrives or does not match its description, which removes most of the real risk. Look at the number of sales rather than the percentage: a seller with 99% across 12 transactions tells you far less than one with 98% across 4,000. Read the two or three most recent negative reviews, because that is where problems show up first. And avoid listings where the photos are stock images rather than the actual device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I buy new, refurbished, or used?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For most people, refurbished is the sweet spot. A professionally refurbished flagship typically costs 30 to 40 percent less than new, arrives in near-perfect condition, and comes with some warranty. Buy new if you want the full manufacturer warranty and the latest model. Buy used if you are comfortable checking battery health and are chasing the lowest possible price, which is where a one-year-old Ultra or Pro Max becomes remarkable value."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does unlocked mean, and do I need it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An unlocked phone works with any carrier's SIM. A locked one only works with the network that originally sold it, and unlocking it later ranges from mildly annoying to impossible. Unless you are buying directly from your own carrier on a contract, always buy unlocked. It costs a little more up front, it is worth more when you sell it, and it is the difference between a phone you own and a phone you are borrowing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will a phone bought abroad work in my country?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually, but check the model number before you buy. Manufacturers ship regional variants with different cellular bands, and a phone built for one market can lose 5G coverage, or an entire band, in another. Some regions ship Galaxy models with a different chipset than others, and US iPhone variants have historically differed from the international ones. Ask the seller for the exact model number and check it against your carrier's supported bands. Also factor in import duty, which can add meaningfully to a cross-border bargain."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which holds its value better, iPhone or Galaxy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhones, consistently and by a clear margin, and that cuts both ways depending on which side of the transaction you are on. If you upgrade every two or three years, an iPhone's stronger resale value can wipe out its higher purchase price. If you keep phones until they die, that advantage never materialises and a Galaxy is simply the cheaper way in. And if you are buying used, Samsung's faster depreciation is working for you, not against you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When is the best time to buy a phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The best prices on any given model appear in the weeks after its successor is announced. Apple typically launches in September and Samsung in January or February, so the months that follow each launch are when the outgoing generation drops hardest. If you are not chasing a specific model, that timing matters less than simply watching the listing you want for a week or two. Prices on the used market move constantly, and patience is worth more than any seasonal sale."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://JOUW-DOMEIN.com/#lineup",
+      "name": "Every iPhone and Samsung Galaxy worth buying in 2026",
+      "description": "The complete line-up compared on TopPhoneDeals: 21 models across five series.",
+      "numberOfItems": 21,
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1,  "name": "iPhone 17 Pro Max", "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-17-series/iphone-17-pro-max/" },
+        { "@type": "ListItem", "position": 2,  "name": "iPhone 17 Pro",     "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-17-series/iphone-17-pro/" },
+        { "@type": "ListItem", "position": 3,  "name": "iPhone 17",         "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-17-series/iphone-17/" },
+        { "@type": "ListItem", "position": 4,  "name": "iPhone Air",        "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-17-series/iphone-air/" },
+        { "@type": "ListItem", "position": 5,  "name": "iPhone 17e",        "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-17-series/iphone-17e/" },
+        { "@type": "ListItem", "position": 6,  "name": "iPhone 16 Pro Max", "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-16-series/iphone-16-pro-max/" },
+        { "@type": "ListItem", "position": 7,  "name": "iPhone 16 Pro",     "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-16-series/iphone-16-pro/" },
+        { "@type": "ListItem", "position": 8,  "name": "iPhone 16 Plus",    "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-16-series/iphone-16-plus/" },
+        { "@type": "ListItem", "position": 9,  "name": "iPhone 16",         "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-16-series/iphone-16/" },
+        { "@type": "ListItem", "position": 10, "name": "iPhone 16e",        "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-16-series/iphone-16e/" },
+        { "@type": "ListItem", "position": 11, "name": "iPhone 15 Pro Max", "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-15-series/iphone-15-pro-max/" },
+        { "@type": "ListItem", "position": 12, "name": "iPhone 15 Pro",     "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-15-series/iphone-15-pro/" },
+        { "@type": "ListItem", "position": 13, "name": "iPhone 15 Plus",    "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-15-series/iphone-15-plus/" },
+        { "@type": "ListItem", "position": 14, "name": "iPhone 15",         "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/iphone-17-vs-16-vs-15-full-series-comparison-2026/iphone-15-series/iphone-15/" },
+        { "@type": "ListItem", "position": 15, "name": "Galaxy S26 Ultra",  "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/galaxy-s26-vs-s25-samsung-series-comparison-2026/samsung-galaxy-s26-series/galaxy-s26-ultra/" },
+        { "@type": "ListItem", "position": 16, "name": "Galaxy S26+",       "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/galaxy-s26-vs-s25-samsung-series-comparison-2026/samsung-galaxy-s26-series/galaxy-s26-plus/" },
+        { "@type": "ListItem", "position": 17, "name": "Galaxy S26",        "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/galaxy-s26-vs-s25-samsung-series-comparison-2026/samsung-galaxy-s26-series/galaxy-s26/" },
+        { "@type": "ListItem", "position": 18, "name": "Galaxy S25 Ultra",  "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/galaxy-s26-vs-s25-samsung-series-comparison-2026/samsung-galaxy-s25-series/galaxy-s25-ultra/" },
+        { "@type": "ListItem", "position": 19, "name": "Galaxy S25+",       "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/galaxy-s26-vs-s25-samsung-series-comparison-2026/samsung-galaxy-s25-series/galaxy-s25-plus/" },
+        { "@type": "ListItem", "position": 20, "name": "Galaxy S25",        "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/galaxy-s26-vs-s25-samsung-series-comparison-2026/samsung-galaxy-s25-series/galaxy-s25/" },
+        { "@type": "ListItem", "position": 21, "name": "Galaxy S25 FE",     "url": "https://JOUW-DOMEIN.com/iphone-vs-samsung-galaxy-2026-full-comparison/galaxy-s26-vs-s25-samsung-series-comparison-2026/samsung-galaxy-s25-series/galaxy-s25-fe/" }
+      ]
+    }
+  ]
+}
+</script>
