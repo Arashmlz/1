@@ -148,3 +148,38 @@ Buiten de scope van deze homepage, maar dit is wat er nu bovenaan zou staan:
 3. **`Product`-schema op de modelpagina's.** Op de homepage heeft dat geen zin; op een
    modelpagina met een prijsrange wel.
 4. **De keuzehulp doortrekken naar de modelpagina's** als "is dit de juiste voor mij?"-blok.
+
+---
+
+## Rank Math-gebruikers: welk schema-bestand?
+
+Er staan twee varianten in `wordpress/`:
+
+| Bestand | Wanneer |
+|---|---|
+| `schema-homepage-rankmath.html` | **Je gebruikt Rank Math of Yoast** — alleen `FAQPage` + `ItemList` |
+| `schema-homepage.html` | Geen SEO-plugin — inclusief `Organization`, `WebSite`, `WebPage` |
+
+Rank Math genereert `Organization`, `WebSite`, `WebPage` en `BreadcrumbList` al zelf.
+Die er nog eens overheen zetten levert twee concurrerende definities van dezelfde site
+op in één `<head>`, en dan moet Google gokken welke hij gelooft. Gebruik dus de
+rankmath-variant en laat de andere ongebruikt staan.
+
+### Ook in Rank Math zelf aanpassen
+
+De schema-snippet regelt de FAQ, maar niet je meta-titel. Die staat in Rank Math en is
+wat mensen daadwerkelijk in Google zien staan:
+
+**Rank Math → Titles & Meta → Homepage** (of via de Rank Math-metabox onderaan de
+homepage zelf).
+
+Als daar nog iets staat in de trant van "TopPhoneDeals – Best iPhone & Samsung Deals",
+dan is dat het eerste wat een zoeker van je ziet — en dan is de hele herpositionering
+op de pagina zelf voor niets. Suggestie in lijn met de nieuwe H1:
+
+- **Titel:** `iPhone or Galaxy? Compare Prices & Models 2026`
+- **Beschrijving:** `Not sure which phone to buy? Answer five questions and get one clear
+  recommendation, then see live prices from trusted eBay sellers worldwide — in your own
+  currency.`
+
+Houd de titel onder ~60 tekens en de beschrijving onder ~155, anders kapt Google af.
