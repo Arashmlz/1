@@ -28,7 +28,8 @@ alle shortcodes en alle compare-tool-hooks zijn ongewijzigd.
 |---|---|
 | `wordpress/homepage.html` | Custom HTML-blok op de homepage |
 | `assets/js/homepage-extra.js` | WPCode → JavaScript-snippet → Site Wide Footer |
-| `wordpress/schema-homepage.html` | WPCode → HTML-snippet → Site Wide Header, **alleen homepage** |
+| `wordpress/schema-homepage-rankmath.html` | WPCode → HTML-snippet → Site Wide Header, **alleen homepage** |
+| `wordpress/schema-homepage.html` | Niet gebruiken — variant zonder SEO-plugin |
 
 Je bestaande `homepage.js` blijft zoals hij is. `homepage-extra.js` is een aanvulling,
 geen vervanging — ze raken elkaars elementen niet.
@@ -37,13 +38,12 @@ geen vervanging — ze raken elkaars elementen niet.
 
 1. Plak `homepage.html` in het Custom HTML-blok (vervangt de oude inhoud).
 2. Nieuwe WPCode JS-snippet met `homepage-extra.js`, Site Wide Footer, activeren.
-3. Nieuwe WPCode HTML-snippet met `schema-homepage.html`, Site Wide Header.
+3. Nieuwe WPCode HTML-snippet met `schema-homepage-rankmath.html`, Site Wide Header.
    **Zet een conditie op "Is Front Page"** — sitewide plaatsen is fout, zie hieronder.
 4. Controleer via <https://search.google.com/test/rich-results>.
 
-Het domein `https://topphonedeals.com` staat al ingevuld in beide schema-bestanden.
-Draait je site op **www**, doe dan één zoek-en-vervang naar `https://www.topphonedeals.com`
-voordat je plakt — schema-URL's moeten exact matchen met de vorm die je site serveert.
+Het domein `https://topphonedeals.com` staat ingevuld en is bevestigd als non-www.
+Er valt niets meer te vervangen.
 
 ---
 
@@ -122,7 +122,7 @@ niet in een find-replace.
 
 ## Aandachtspunten
 
-**De FAQ-tekst op twee plekken.** De antwoorden in `schema-homepage.html` moeten
+**De FAQ-tekst op twee plekken.** De antwoorden in `schema-homepage-rankmath.html` moeten
 woordelijk overeenkomen met wat er in `homepage.html` staat. Verander je er één,
 verander dan de andere ook. Schema die niet matcht met de zichtbare pagina is een
 overtreding van Google's richtlijnen, geen slordigheidje.
@@ -133,7 +133,7 @@ staan — dat is een reden voor een handmatige maatregel.
 
 **Modellen bijwerken.** Voeg je een model toe, dan moet dat op drie plekken:
 de `MODELS`-array in `homepage-extra.js`, de line-up in `homepage.html`, en de
-`ItemList` in `schema-homepage.html`.
+`ItemList` in `schema-homepage-rankmath.html`.
 
 ---
 
